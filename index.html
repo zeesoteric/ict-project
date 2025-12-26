@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>For Zaheen</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            background: url("background.jpg") no-repeat center center / cover;
+            font-family: Georgia, serif;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Overlay */
+        .overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.65);
+            z-index: 1;
+        }
+
+        /* Content */
+        .content {
+            position: relative;
+            z-index: 2;
+            max-width: 900px;
+            max-height: 90vh;
+            overflow-y: auto;
+            padding: 40px 30px;
+            text-align: center;
+            line-height: 1.8;
+        }
+
+        h2 {
+            margin: 40px 0 15px;
+            letter-spacing: 2px;
+            font-weight: normal;
+            opacity: 0.9;
+        }
+
+        p {
+            margin-bottom: 12px;
+            font-size: 1.1rem;
+        }
+
+        .signature {
+            margin-top: 25px;
+            font-style: italic;
+            opacity: 0.85;
+        }
+
+        /* Tap to start */
+        .tap {
+            position: fixed;
+            bottom: 20px;
+            width: 100%;
+            text-align: center;
+            font-size: 0.9rem;
+            opacity: 0.7;
+            z-index: 3;
+            pointer-events: none;
+        }
+
+        @media (max-width: 768px) {
+            p {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="overlay"></div>
+
+<div class="content">
+
+    <p>O in this dark cold night of October<br>
+    All of my heart just wants to dial your number</p>
+
+    <p>The beautiful act of missing<br>
+    Your thoughts coming like a cold breeze hissing</p>
+
+    <p>You really are my spark<br>
+    Everytime pulling me out of the dark</p>
+
+    <p>O what a privilege to have you<br>
+    To love you to miss u<br>
+    To adore and admire you<br>
+    To have you in my heart you and only you</p>
+
+    <h2>PIECE 2</h2>
+
+    <p>She isn't a discussion that can be concluded,<br>
+    Making me feel like I'm always included,</p>
+
+    <p>Sometimes wonders vainly that she makes me burdened,<br>
+    And here me I've never felt as kindred,</p>
+
+    <p>The tragedy of us is no glance,<br>
+    United by purity and divided by distance,</p>
+
+    <p>Don't really know how to explain it to her,<br>
+    Even her sleeping brings poise and serenity coz she's my peacemaker,</p>
+
+    <p>So miss zaheen,<br>
+    Thanks for making me seen,</p>
+
+    <p>I say it with infinite love,<br>
+    Our bond is purer than flight of a dove 🕊️.</p>
+
+    <p class="signature">Regards<br>Yours truly</p>
+
+    <h2>PIECE 3</h2>
+
+    <p>Went out in wind seeking some peace,<br>
+    And my heart showed me your picture after hearing the word "peace"</p>
+
+    <p>The person who has my heart and it's every piece,<br>
+    For u I can go on foot on a war in Greece</p>
+
+    <p>In this cold weather I wanna stitch you a sweater made out of fleece,<br>
+    You make my life fluent like it's going with some grease</p>
+
+    <h2>PIECE 4</h2>
+
+    <p>Met a girl and she met me,<br>
+    Felt like I always knew her and she knew me,</p>
+
+    <p>My heart immediately approved her and she approved me,<br>
+    I wanna keep her forever and she wants to keeps me,</p>
+
+    <p>Did I love her and she loved me ?<br>
+    O with all the underlying depths of my heart yes and she loved me,</p>
+
+    <p>No better feeling than admiring her and her talking to me,<br>
+    I can't stand the thought of losing her and she can't stand the thought of losing me,</p>
+
+    <p>My life got so much better after knowing her as she paved me,<br>
+    Zaheen can I annoy you and you wanna annoy me ?</p>
+
+    <h2>PIECE 5</h2>
+
+    <p>Wandering through my thoughts noticed what you made me explore<br>
+    I look back at the happiest moments and yours memories galore</p>
+
+    <p>Our moments in my mind are the things I most wanna decore<br>
+    This serene bond is nothing short of rubies and is fascinatingly demure</p>
+
+    <p>Hidden from the outer world you are here for me to procure<br>
+    Your utter innocent presence makes me feel at home and secure</p>
+
+    <p>Before welcoming your thoughts in my heart my world was obscure<br>
+    For me no illness is hazardous coz I have you , the sweetest cure</p>
+
+    <p>Scared from a nightmare I woke up from my slumber<br>
+    And the thought of you as my safe place I could not encumber</p>
+
+    <p>That feeling of fulfillment I feel from the smell of your hair<br>
+    You are so deep rooted in core of my heart, losing you would be the murder of my flair</p>
+
+</div>
+
+<div class="tap">Tap anywhere to start the music 🎵</div>
+
+<audio id="bgMusic" loop>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+    document.addEventListener("click", function () {
+        const music = document.getElementById("bgMusic");
+        music.play();
+    }, { once: true });
+</script>
+
+</body>
+</html>
+
